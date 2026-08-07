@@ -1,4 +1,4 @@
-let apiKey = "2d3ac9e9c028af9d6d7762505c2f3e96";
+let apiKey = "2d3ac9e9c028af9d6d7762505c2f3e96"
 
 let searchBtn = document.querySelector("#search-btn");
 let resultBox = document.querySelector("#result");
